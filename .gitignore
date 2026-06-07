@@ -1,0 +1,9 @@
+# Rust build artifacts
+/target
+
+# Cargo.lock is omitted for library crates
+Cargo.lock
+
+# Backup and editor files
+**/*.rs.bk
+*.log

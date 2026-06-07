@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Feature flags and capability gates for AI agent tool access"
 license = "MIT"
+readme = "README.md"
 repository = "https://github.com/MukundaKatta/agent-feature-gate-rs"
 keywords = ["llm", "agent", "features", "flags", "capabilities"]
 categories = ["development-tools"]
